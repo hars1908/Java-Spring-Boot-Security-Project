@@ -26,15 +26,15 @@ spring:
 
     host: smtp.gmail.com
     port: 587
-    username: harsh19joshi@gmail.com
-    password: hj302012
+    username: YourEmailId
+    password: YourPassword
 
     properties:
       mail:
         smtp:
           auth: true
           starttls:
-            enable: false
+            enable: true
 
 
 server:
